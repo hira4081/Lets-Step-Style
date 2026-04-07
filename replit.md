@@ -16,6 +16,16 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Lets Step (artifacts/lets-step)
+- **Kind**: react-vite web app
+- **Preview path**: `/`
+- **Description**: E-commerce website for a Pakistani shoe brand
+- **Color theme**: Black, white, and light green (#2d7a45)
+- **Pages**: Home, Products, About, Contact
+- **Features**: Navbar, Footer with socials, responsive design, product filtering, contact form
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
